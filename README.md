@@ -1,178 +1,137 @@
-# Hey, I'm Bhola Pawar! 👋
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Sanket%20Pawar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20%7C%20Full%20Stack%20Developer&descAlignY=58" alt="Sanket Pawar, MERN Stack and Full Stack Developer" />
+</p>
 
-### Full Stack Developer | MERN Stack Developer | Software Engineering Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+ideas+into+reality+%F0%9F%9A%80;MongoDB+%7C+Express+%7C+React+%7C+Node.js;Real-time+apps+with+Socket.io+%26+WebRTC;Learn.+Build.+Break.+Fix.+Repeat." alt="Typing animation" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Full+Stack+Web+Developer;MERN+Stack+Enthusiast;Learning+DSA+%26+Software+Engineering;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Reality;Full+Stack+Web+Developer;MERN+Stack+Enthusiast;Learning+DSA+%26+Software+Engineering;Always+Learning.+Always+Building)." alt="Typing SVG" />
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/sanketpawar113](https://github.com/sanketpawar113)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/sanketpawar113/](https://www.linkedin.com/in/sanketpawar113/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:pawarsanket229\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sanketpawar113/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pawarsanket229@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/sanketpawar113"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm a passionate Full Stack Developer who enjoys turning ideas into functional, user-friendly web applications.
-
-I believe software engineering is not just about writing code — it's about solving problems, understanding systems, and continuously improving.
-
-- 💻 Focused on Full Stack & MERN Stack Development.
-- 🌱 Currently strengthening my Data Structures & Algorithms.
-- 🔭 Building real-world web applications and exploring new technologies.
-- 🧠 Interested in problem-solving, backend architecture, and scalable applications.
-- 🤝 Open to collaboration, learning opportunities, and meaningful projects.
-- ⚡ My philosophy: **Learn. Build. Break. Fix. Repeat.**
+```js
+const sanket = {
+  role: "MERN / Full Stack Developer",
+  location: "Pune, Maharashtra 🇮🇳",
+  education: "BCA, Ajeenkya DY Patil University (2023 – 2026)",
+  internships: ["CodeCraft Technologies", "Meadows Agriculture"],
+  loves: ["REST APIs", "Real-time apps", "Performance optimization"],
+  currentlyLearning: "Data Structures & Algorithms",
+  openTo: "Opportunities and collaborations 🤝",
+};
+```
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Arsenal
 
-### Languages
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,sql](https://skillicons.dev/icons?i=html,css,js,sql)" />
-\</p>
-
-### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,materialui](https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,materialui)" />
-\</p>
-
-### Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
-
-### Databases
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
-
-### DevOps & Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,aws,postman,linux,githubactions,vercel](https://skillicons.dev/icons?i=git,github,docker,aws,postman,linux,githubactions,vercel)" />
-\</p>
-
-### Testing
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white](https://img.shields.io/badge/Jest-C21325?style=for-the-badge\&logo=jest\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge\&logo=vitest\&logoColor=white)" />
-\</p>
+| Area | Tools |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,html,css" alt="JavaScript, TypeScript, HTML, CSS" /> + SQL |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,materialui" alt="React, Redux, Tailwind, Bootstrap, Material UI" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" /> + REST, JWT, MVC |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB, MySQL" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman,linux,docker,aws,githubactions,vercel" alt="Git, GitHub, Postman, Linux, Docker, AWS, GitHub Actions, Vercel" /> |
+| **Testing** | <img src="https://skillicons.dev/icons?i=jest,vitest" alt="Jest, Vitest" /> + React Testing Library |
 
 ---
 
 ## 💼 Experience
 
-**Frontend Developer Intern**
-Meadows Agriculture Private Limited | Pune, Maharashtra
-*June 2025 – July 2025*
+### 🔷 MERN Stack Developer Intern · CodeCraft Technologies
+`Nov 2025 – Jan 2026` · Pune
+- ⚙️ Built full-stack applications with MongoDB, Express.js, React and Node.js
+- 🔐 Designed REST APIs for authentication, data management and business logic
+- ⚡ Optimized MongoDB queries through schema design and indexing
 
-- Developed secure login and signup functionality with form validation.
-- Built responsive UI components with cross-device compatibility.
-- Integrated frontend components with backend APIs for dynamic data rendering.
-- Collaborated with developers and maintained clean, reusable code.
+### 🔶 Frontend Developer Intern · Meadows Agriculture Pvt. Ltd.
+`Jun 2025 – Jul 2025` · Pune
+- 📱 Developed responsive React UI components that work across devices
+- 🔒 Built secure authentication with validation and error handling
+- 🔗 Connected the frontend to REST APIs for dynamic data
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. GoStay – Accommodation Booking Platform
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A full-stack web application for exploring and booking rooms, flats, and hotels.
+### 🏨 GoStay
+**Find and book rooms, flats and hotels**
 
-**Tech Stack:** Node.js, Express.js, MongoDB, Mongoose, REST APIs, JWT
+- JWT authentication and protected routes
+- APIs for listings, bookings and users
+- Listing reviews and MVC architecture
 
-- Developed RESTful APIs for property listings, bookings, and user management.
-- Implemented authentication and authorization using JWT.
-- Built dynamic listing and review functionality.
-- Followed MVC architecture for maintainable backend development.
+`Node.js` `Express` `MongoDB` `JWT`
 
-🔗 [**Live Demo**](https://gostay-2.onrender.com/listings) | [**Source Code**](https://github.com/sanketpawar113/GO-TRAVEL)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge)](https://gostay-2.onrender.com/listings)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/sanketpawar113/GO-TRAVEL)
 
-### 2. NovaMeet – Real-Time Video Conferencing & Chat
+</td>
+<td width="50%" valign="top">
 
-A real-time communication application featuring video conferencing and instant messaging.
+### 🎥 NovaMeet
+**Video conferencing and instant chat**
 
-**Tech Stack:** Node.js, Express.js, Socket.io, WebRTC, MongoDB
+- Peer-to-peer video with WebRTC
+- Real-time messaging with Socket.io
+- Authentication and session management
 
-- Developed real-time messaging using Socket.io.
-- Implemented peer-to-peer video communication using WebRTC.
-- Built backend functionality for real-time events and multiple users.
-- Integrated authentication and session management.
+`Node.js` `Socket.io` `WebRTC` `MongoDB`
 
-🔗 [**Live Demo**](https://novameet-rust.vercel.app/) | [**Source Code**](https://github.com/sanketpawar113/novameet)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge)](https://novameet-rust.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/sanketpawar113/novameet)
 
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sanketpawar113&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sanketpawar113\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sanketpawar113&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sanketpawar113\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="90%" src="[https://streak-stats.demolab.com?user=sanketpawar113&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sanketpawar113\&theme=tokyonight\&hide_border=true)" />
-\</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🏆 Certifications & Achievements
+## 📊 GitHub Stats
 
-- 🥇 Participated in University-Level Hackathon – ADYPU (2024).
-- 🤝 Community Volunteer – DevTown Learning Community (2024).
-- 📜 Tech Summer Project Certificate – Sunstone School of Technology (November 2024).
-- 🍃 Completed MongoDB Official Course on Data Modeling (November 2025).
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanketpawar113&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanketpawar113&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=sanketpawar113&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+</p>
 
 ---
+
+## 🏆 Achievements
+
+- 🥇 University-level Hackathon participant, ADYPU (2024)
+- 🤝 Community Volunteer, DevTown Learning Community (2024)
+- 📜 Tech Summer Project Certificate, Sunstone School of Technology (Nov 2024)
+- 🍃 MongoDB official course on Data Modeling (Nov 2025)
 
 ## 🎓 Education
 
-**Bachelor's Degree – Ajeenkya DY Patil University**
+**Bachelor of Computer Applications**, Ajeenkya DY Patil University (2023 – 2026) · CGPA 7.1
 
-- Graduation Year: 2026
-- CGPA: 7.0
+## 🎯 Beyond Code
 
-**HSC:** NES Science College, Nanded – 50.8%
-
-**SSC:** Mahatma Jyotiba Phule School – 76.4%
+🏸 Badminton  ·  🎵 Music  ·  🧩 Problem solving
 
 ---
 
-## 💡 Beyond Coding
+<p align="center">
+  <b>💬 Have an idea or an opportunity? Let's build it together.</b><br/>
+  <i>⭐ If you like my work, star a repo!</i>
+</p>
 
-When I'm not coding, I enjoy:
-
-- 🏸 Playing badminton.
-- 🎵 Listening to music.
-- 🧩 Exploring programming concepts and solving problems.
-- 🌱 Learning new technologies and improving myself.
-
----
-
-## 🤝 Let's Connect!
-
-I'm always interested in connecting with developers, exchanging ideas, collaborating on projects, and exploring opportunities in software engineering.
-
-\<p align="center">   \<a href="[https://github.com/sanketpawar113](https://github.com/sanketpawar113)">     \<img src="[https://img.shields.io/badge/Follow%20Me-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Follow%20Me-GitHub-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/sanketpawar113/](https://www.linkedin.com/in/sanketpawar113/)">     \<img src="[https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
-
-\<p align="center">   \<b>Thanks for visiting my profile! ⭐\</b>   \<br/>   \<i>"Great software is built one problem, one solution, and one line of code at a time."\</i> \</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" />
-\</p>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="" />
+</p>
