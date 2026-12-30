@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Sanket%20Pawar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20%7C%20Full%20Stack%20Developer&descAlignY=58" alt="Sanket Pawar, MERN Stack and Full Stack Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Bhola%20Pawar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20%7C%20Full%20Stack%20Developer&descAlignY=58" alt="Sanket Pawar, MERN Stack and Full Stack Developer" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 ## 👨‍💻 About Me
 
 ```js
-const sanket = {
+const Bhola = {
   role: "MERN / Full Stack Developer",
   location: "Pune, Maharashtra 🇮🇳",
   education: "BCA, Ajeenkya DY Patil University (2023 – 2026)",
